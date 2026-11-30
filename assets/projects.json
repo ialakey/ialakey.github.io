@@ -1,6 +1,6 @@
 {
   "user": "ialakey",
-  "generated": "2026-11-26T13:58:31Z",
+  "generated": "2026-11-30T15:38:21Z",
   "repoCount": 26,
   "projects": [
     {
@@ -39,7 +39,7 @@
       "desc": "Python library that turns player embeds from eight different hosts into direct HLS/DASH/MP4 links. One interface, a parser per provider, published on PyPI.",
       "lang": "Python",
       "color": "#3572A5",
-      "stars": 13,
+      "stars": 14,
       "badge": "PyPI",
       "url": "https://github.com/ialakey/anime-dl-core"
     },
